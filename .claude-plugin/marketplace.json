@@ -1,0 +1,14 @@
+{
+  "name": "working-agreement",
+  "owner": {
+    "name": "VGabriel45"
+  },
+  "plugins": [
+    {
+      "name": "working-agreement",
+      "source": "./",
+      "description": "A way of working for Claude Code: briefs with a proof of done, memory passes, handoffs, taste, skills from finished jobs, evals and reviews.",
+      "category": "productivity"
+    }
+  ]
+}

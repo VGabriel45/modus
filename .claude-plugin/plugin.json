@@ -1,0 +1,19 @@
+{
+  "name": "working-agreement",
+  "displayName": "Working agreement",
+  "version": "0.1.0",
+  "description": "A way of working for Claude Code: briefs with a proof of done, a memory pass after every task, handoffs, a taste file, skills built from finished jobs, evals, and nightly and weekly reviews. The agreement loads at the start of every session.",
+  "author": {
+    "name": "VGabriel45"
+  },
+  "license": "UNLICENSED",
+  "keywords": ["workflow", "briefs", "memory", "handoff", "skills", "evals", "reviews"],
+  "userConfig": {
+    "person_dir": {
+      "type": "string",
+      "title": "Personal folder",
+      "description": "Folder for your own files that follow you across projects: rules, taste, voice, inspiration and skill corrections.",
+      "default": "~/Documents/working-agreement/me"
+    }
+  }
+}
