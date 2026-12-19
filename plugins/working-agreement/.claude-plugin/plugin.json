@@ -6,7 +6,7 @@
   "author": {
     "name": "VGabriel45"
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "keywords": ["workflow", "briefs", "memory", "handoff", "skills", "evals", "reviews"],
   "userConfig": {
     "person_dir": {

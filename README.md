@@ -73,3 +73,7 @@ assets/                           the diagram above
 - The hook output is capped at 10,000 characters by Claude Code. The agreement is about 6,200; keep `rules.md` under 2,500. The hook warns when the total passes 9,500.
 - A plugin cannot ship scheduled tasks. Setup offers to create them per project.
 - Plugin files are replaced on update, so corrections and evals for these skills live in the person folder.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
