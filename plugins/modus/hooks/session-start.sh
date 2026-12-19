@@ -15,7 +15,7 @@ fi
 [ -n "$project" ] || project=$(pwd)
 
 person="${CLAUDE_PLUGIN_OPTION_PERSON_DIR:-${CLAUDE_PLUGIN_OPTION_person_dir:-}}"
-[ -n "$person" ] || person="$HOME/Documents/working-agreement/me"
+[ -n "$person" ] || person="$HOME/Documents/modus/me"
 case "$person" in
   "~") person="$HOME" ;;
   "~"/*) person="$HOME/${person#\~/}" ;;
@@ -37,7 +37,7 @@ output=$(
   echo "- Project hard rules: \`$project/.claude/CLAUDE.md\` ($(state "$project/.claude/CLAUDE.md"))."
   echo "- Plugin folder (templates): \`$root\`."
   if [ ! -e "$workflow" ] || [ ! -e "$person" ]; then
-    echo "- Setup is not finished here. Tell the user once, at the start, to run \`/working-agreement:setup\`. Until then, follow the agreement and create files only when a rule needs them."
+    echo "- Setup is not finished here. Tell the user once, at the start, to run \`/modus:setup\`. Until then, follow the agreement and create files only when a rule needs them."
   fi
   if [ -f "$person/rules.md" ]; then
     echo

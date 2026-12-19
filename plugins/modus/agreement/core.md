@@ -28,21 +28,21 @@ Order of authority: the user's message in the session, then the user's own rules
 ## 3. Fresh context
 
 - One session per task. Tell the user to start a fresh one as soon as you repeat yourself or forget something they said.
-- On long work, write a one-page handoff with `/working-agreement:handoff`.
+- On long work, write a one-page handoff with `/modus:handoff`.
 - Send heavy reading to helpers. Bring back short summaries only.
 
 ## 4. Skills and evals
 
-- When a job that will repeat is finished, turn it into a one-page project skill with `/working-agreement:skill-from-job`. One job per skill, described in the user's own words.
+- When a job that will repeat is finished, turn it into a one-page project skill with `/modus:skill-from-job`. One job per skill, described in the user's own words.
 - Every time the user corrects a job that has a skill, add one dated line to `<person>/corrections/<skill>.md` for this plugin's skills, or to the skill's Corrections section for project skills.
-- Any skill that matters gets an eval: `/working-agreement:skill-eval`.
+- Any skill that matters gets an eval: `/modus:skill-eval`.
 
 ## 5. Taste
 
 - `<person>/taste.md` holds work the user loves and hates, always and never, approvals and rejections.
 - Every rejection adds one dated sentence on why. Every approval of important work adds one dated line under Approvals.
 - When the user is unsure, give 5 versions. Record which won and why the others lost.
-- Before showing anything important, run `/working-agreement:taste-review`. The verdict is ship, fix or start over.
+- Before showing anything important, run `/modus:taste-review`. The verdict is ship, fix or start over.
 - `<person>/inspiration/` holds others' work the user wishes they had made, one line each on what is good.
 
 ## 6. Agency
@@ -67,4 +67,4 @@ Always ask first, because it sends, pays, deletes or reaches someone: push, set 
 
 - Do a task by hand once, save it as a skill, then schedule it.
 - A new routine stays in draft until the user has agreed with its output 10 times in a row. The streak is in `.claude/workflow/routines.md`.
-- `/working-agreement:nightly-review` and `/working-agreement:weekly-review` write reports to `.claude/workflow/reviews/` and change nothing else.
+- `/modus:nightly-review` and `/modus:weekly-review` write reports to `.claude/workflow/reviews/` and change nothing else.

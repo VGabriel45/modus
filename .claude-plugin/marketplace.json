@@ -1,17 +1,17 @@
 {
-  "name": "working-agreement",
+  "name": "modus",
   "owner": {
     "name": "VGabriel45"
   },
   "plugins": [
     {
-      "name": "working-agreement",
-      "source": "./plugins/working-agreement",
+      "name": "modus",
+      "source": "./plugins/modus",
       "description": "A way of working for Claude Code: briefs with a proof of done, memory passes, handoffs, taste, skills from finished jobs, evals and reviews.",
       "category": "productivity"
     }
   ],
   "metadata": {
-    "description": "The working-agreement plugin for Claude Code."
+    "description": "Modus, a plugin for Claude Code."
   }
 }

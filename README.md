@@ -1,4 +1,4 @@
-# Working agreement
+# Modus
 
 ![How the plugin works: your rules load at every session start; briefs, memory, skills, evals and taste feed the model; reviews of your sessions keep those five current.](assets/how-it-works.png)
 
@@ -19,7 +19,7 @@ The agreement loads at the start of every session through a SessionStart hook. T
 |---|---|---|
 | Plugin | The agreement, skills, templates | This repo |
 | Project | Hard rules, briefs, backlog, inbox, friction, handoffs, reviews, routines | `.claude/CLAUDE.md` and `.claude/workflow/` in each project |
-| Person | Your own rules, taste, voice, inspiration, skill corrections, plugin skill evals | The `person_dir` option, default `~/Documents/working-agreement/me` |
+| Person | Your own rules, taste, voice, inspiration, skill corrections, plugin skill evals | The `person_dir` option, default `~/Documents/modus/me` |
 
 Project memory stays where Claude Code keeps it.
 
@@ -32,22 +32,22 @@ claude plugin marketplace add <owner>/<repo>
 ```
 
 ```bash
-cd <your project> && claude plugin install working-agreement@working-agreement --scope local
+cd <your project> && claude plugin install modus@modus --scope local
 ```
 
-Start a session there and run `/working-agreement:setup`.
+Start a session there and run `/modus:setup`.
 
 To try it without installing:
 
 ```bash
-claude --plugin-dir <path to this repo>/plugins/working-agreement
+claude --plugin-dir <path to this repo>/plugins/modus
 ```
 
 ## Repo layout
 
 ```
 .claude-plugin/marketplace.json   the marketplace, listing one plugin
-plugins/working-agreement/        the plugin
+plugins/modus/        the plugin
   .claude-plugin/plugin.json
   hooks/                          SessionStart hook that loads the agreement
   agreement/core.md               the rules loaded at session start
@@ -60,13 +60,13 @@ assets/                           the diagram above
 
 | Skill | Use it for |
 |---|---|
-| `/working-agreement:setup` | Create the project and personal files; offer the scheduled reviews |
-| `/working-agreement:handoff` | A one-page handoff for a fresh session |
-| `/working-agreement:taste-review` | Check work against your taste file before showing it |
-| `/working-agreement:skill-from-job` | Turn a finished job into a project skill |
-| `/working-agreement:skill-eval` | Build or run an eval for a skill |
-| `/working-agreement:nightly-review` | Propose fixes from the day's corrections |
-| `/working-agreement:weekly-review` | Check memory, pick a friction item, show the trend |
+| `/modus:setup` | Create the project and personal files; offer the scheduled reviews |
+| `/modus:handoff` | A one-page handoff for a fresh session |
+| `/modus:taste-review` | Check work against your taste file before showing it |
+| `/modus:skill-from-job` | Turn a finished job into a project skill |
+| `/modus:skill-eval` | Build or run an eval for a skill |
+| `/modus:nightly-review` | Propose fixes from the day's corrections |
+| `/modus:weekly-review` | Check memory, pick a friction item, show the trend |
 
 ## Limits
 
