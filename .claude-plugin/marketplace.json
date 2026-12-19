@@ -6,9 +6,12 @@
   "plugins": [
     {
       "name": "working-agreement",
-      "source": "./",
+      "source": "./plugins/working-agreement",
       "description": "A way of working for Claude Code: briefs with a proof of done, memory passes, handoffs, taste, skills from finished jobs, evals and reviews.",
       "category": "productivity"
     }
-  ]
+  ],
+  "metadata": {
+    "description": "The working-agreement plugin for Claude Code."
+  }
 }

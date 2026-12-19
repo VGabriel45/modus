@@ -1,5 +1,7 @@
 # Working agreement
 
+![How the plugin works: your rules load at every session start; briefs, memory, skills, evals and taste feed the model; reviews of your sessions keep those five current.](assets/how-it-works.png)
+
 A Claude Code plugin for one way of working:
 
 - every task starts with a brief and the proof of done the user names
@@ -38,7 +40,20 @@ Start a session there and run `/working-agreement:setup`.
 To try it without installing:
 
 ```bash
-claude --plugin-dir <path to this repo>
+claude --plugin-dir <path to this repo>/plugins/working-agreement
+```
+
+## Repo layout
+
+```
+.claude-plugin/marketplace.json   the marketplace, listing one plugin
+plugins/working-agreement/        the plugin
+  .claude-plugin/plugin.json
+  hooks/                          SessionStart hook that loads the agreement
+  agreement/core.md               the rules loaded at session start
+  skills/                         setup and the six workflow skills
+  templates/                      files setup copies into projects and the person folder
+assets/                           the diagram above
 ```
 
 ## Skills

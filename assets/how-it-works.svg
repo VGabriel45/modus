@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1450 1010" width="1450" height="1010" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#bdbdb6"/>
+    </marker>
+  </defs>
+
+  <rect width="1450" height="1010" fill="#ffffff"/>
+
+  <text x="80" y="72" font-size="28" font-weight="600" fill="#1a1a1a">The plugin is the setup around the model</text>
+
+  <rect x="100" y="112" width="1250" height="850" rx="26" fill="none" stroke="#cfcfca" stroke-width="2" stroke-dasharray="9 7"/>
+
+  <g transform="rotate(-1.5 260 160)">
+    <rect x="140" y="140" width="240" height="44" rx="3" fill="#f5d98b"/>
+    <text x="260" y="170" font-size="21" font-weight="600" fill="#1a1a1a" text-anchor="middle">working-agreement</text>
+  </g>
+
+  <!-- Always loaded -->
+  <rect x="445" y="196" width="560" height="60" rx="12" fill="#faf7ef" stroke="#d6d2c4" stroke-width="1.5"/>
+  <text x="725" y="223" font-size="17" font-weight="600" fill="#1a1a1a" text-anchor="middle">Loaded at every session start</text>
+  <text x="725" y="246" font-size="15" fill="#555" text-anchor="middle">your own rules · the project's hard rules · ask before anything you can't undo</text>
+  <line x1="725" y1="257" x2="725" y2="293" stroke="#bdbdb6" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- The model -->
+  <rect x="485" y="298" width="480" height="96" rx="14" fill="#ffffff" stroke="#222" stroke-width="2.5"/>
+  <text x="725" y="337" font-size="22" font-weight="600" fill="#1a1a1a" text-anchor="middle">The model</text>
+  <text x="725" y="370" font-size="18" fill="#555" text-anchor="middle">the same one everyone else has</text>
+
+  <!-- Arrows from the five parts to the model -->
+  <g stroke="#bdbdb6" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="261" y1="558" x2="585" y2="400"/>
+    <line x1="493" y1="558" x2="655" y2="400"/>
+    <line x1="725" y1="558" x2="725" y2="400"/>
+    <line x1="957" y1="558" x2="795" y2="400"/>
+    <line x1="1189" y1="558" x2="865" y2="400"/>
+  </g>
+
+  <!-- Five parts -->
+  <g font-size="18" text-anchor="middle">
+    <g>
+      <rect x="159" y="560" width="205" height="134" rx="14" fill="#fff" stroke="#cfcfca" stroke-width="2"/>
+      <text x="261" y="601" font-size="22" font-weight="600" fill="#1a1a1a">Briefs</text>
+      <text x="261" y="630" fill="#555">what you want</text>
+      <rect x="191" y="648" width="140" height="28" rx="7" fill="#f6f3ea"/>
+      <text x="261" y="667" font-size="14" fill="#6b5a24" font-family="Menlo, monospace">brief + Check</text>
+    </g>
+    <g>
+      <rect x="391" y="560" width="205" height="134" rx="14" fill="#fff" stroke="#cfcfca" stroke-width="2"/>
+      <text x="493" y="601" font-size="22" font-weight="600" fill="#1a1a1a">Memory</text>
+      <text x="493" y="630" fill="#555">what you know</text>
+      <rect x="428" y="648" width="130" height="28" rx="7" fill="#f6f3ea"/>
+      <text x="493" y="667" font-size="14" fill="#6b5a24" font-family="Menlo, monospace">memory pass</text>
+    </g>
+    <g>
+      <rect x="623" y="560" width="205" height="134" rx="14" fill="#fff" stroke="#cfcfca" stroke-width="2"/>
+      <text x="725" y="601" font-size="22" font-weight="600" fill="#1a1a1a">Skills</text>
+      <text x="725" y="630" fill="#555">how you work</text>
+      <rect x="652" y="648" width="146" height="28" rx="7" fill="#f6f3ea"/>
+      <text x="725" y="667" font-size="14" fill="#6b5a24" font-family="Menlo, monospace">skill-from-job</text>
+    </g>
+    <g>
+      <rect x="855" y="560" width="205" height="134" rx="14" fill="#fff" stroke="#cfcfca" stroke-width="2"/>
+      <text x="957" y="601" font-size="22" font-weight="600" fill="#1a1a1a">Evals</text>
+      <text x="957" y="630" fill="#555">how you check</text>
+      <rect x="897" y="648" width="120" height="28" rx="7" fill="#f6f3ea"/>
+      <text x="957" y="667" font-size="14" fill="#6b5a24" font-family="Menlo, monospace">skill-eval</text>
+    </g>
+    <g>
+      <rect x="1087" y="560" width="205" height="134" rx="14" fill="#fff" stroke="#cfcfca" stroke-width="2"/>
+      <text x="1189" y="601" font-size="22" font-weight="600" fill="#1a1a1a">Taste</text>
+      <text x="1189" y="630" fill="#555">what good is</text>
+      <rect x="1124" y="648" width="130" height="28" rx="7" fill="#f6f3ea"/>
+      <text x="1189" y="667" font-size="14" fill="#6b5a24" font-family="Menlo, monospace">taste-review</text>
+    </g>
+  </g>
+
+  <!-- Reviews feed back into the five parts -->
+  <g stroke="#bdbdb6" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)">
+    <line x1="560" y1="808" x2="261" y2="700"/>
+    <line x1="640" y1="808" x2="493" y2="700"/>
+    <line x1="725" y1="808" x2="725" y2="700"/>
+    <line x1="810" y1="808" x2="957" y2="700"/>
+    <line x1="890" y1="808" x2="1189" y2="700"/>
+  </g>
+
+  <rect x="445" y="810" width="560" height="112" rx="14" fill="#fff" stroke="#cfcfca" stroke-width="2"/>
+  <text x="725" y="850" font-size="22" font-weight="600" fill="#1a1a1a" text-anchor="middle">Reviews</text>
+  <text x="725" y="880" font-size="18" fill="#555" text-anchor="middle">find your corrections, propose fixes</text>
+  <text x="725" y="906" font-size="14" fill="#6b5a24" text-anchor="middle" font-family="Menlo, monospace">nightly-review · weekly-review</text>
+
+  <!-- Loop: sessions go to the reviews -->
+  <path d="M967,346 H1322 V866 H1011" fill="none" stroke="#bdbdb6" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="1150" y="334" font-size="15" fill="#8a8a85" text-anchor="middle">every session</text>
+  <text x="150" y="800" font-size="15" fill="#8a8a85">keeps the five current</text>
+</svg>
