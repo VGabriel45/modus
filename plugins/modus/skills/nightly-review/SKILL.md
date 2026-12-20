@@ -1,11 +1,11 @@
 ---
 name: nightly-review
-description: Review the day's Claude sessions in this project and propose changes to memory or skills. Use when the user says "nightly review", "review today's sessions", "what did I correct today", or when the scheduled task runs.
+description: Review the day's sessions in this project, from Claude Code and Codex, and propose changes to memory or skills. Use when the user says "nightly review", "review today's sessions", "what did I correct today", or when the scheduled task runs.
 ---
 
 # Nightly review
 
-Finds where the user had to correct Claude, ask twice, or repeat a job, and proposes exact fixes for the user to approve in the morning. It also produces the counts that show whether the working agreement is helping.
+Finds where the user had to correct the assistant, ask twice, or repeat a job, and proposes exact fixes for the user to approve in the morning. It also produces the counts that show whether the working agreement is helping.
 
 **It changes nothing.** The only file it writes is its own report. No edits to memory, skills, the taste file, the inbox, `routines.md` or code. No commits, no pushes.
 
@@ -13,14 +13,14 @@ Finds where the user had to correct Claude, ask twice, or repeat a job, and prop
 
 1. Read `<person>/corrections/nightly-review.md` if it exists (the person folder is listed under "This session" in the working agreement). Those are past corrections; follow them.
 2. Find the window. Read the newest `*-nightly.md` in `.claude/workflow/reviews/` and start from its date. With none, use the last 24 hours. This keeps a skipped night from being lost.
-3. List the transcripts. Claude Code keeps them in `~/.claude/projects/<slug>/*.jsonl`, where `<slug>` is the project's absolute path with every character that is not a letter or digit turned into `-` (`/Users/me/my.app` becomes `-Users-me-my-app`). Take every folder whose name starts with that slug, which covers worktree sessions too. The memory folder in your system prompt sits inside the main one. Take the files modified inside the window. Skip review sessions themselves: any transcript whose first typed message starts with "Run the nightly review" or "Run the weekly review".
-4. Pull out only what the user typed. The files can be very large, so never read one whole. Use `jq` on lines where `.type == "user"` and `.message.content` is a string, or the text parts when it is an array. Skip tool results, system reminders, hook output, lines flagged `isMeta` or `isSidechain`, automated events, context summaries and injected task briefs. None of those are the user's words.
-5. For each message that corrects something, read the assistant text just before it, so the report says what was corrected.
-6. Read the memory index (`MEMORY.md` in the memory folder named in your system prompt). Do not propose a fact that is already saved. If a saved fact was ignored, say that instead: the fix is different.
+3. Pull out what the user typed. Run `python3 <this skill's folder>/list-sessions.py <project> <window start>` (the skill's folder is `<plugin folder>/skills/nightly-review/`, with the plugin folder listed under "This session"). It reads Claude Code transcripts (`~/.claude/projects/<slug>*/`, worktrees included) and Codex transcripts (`~/.codex/sessions/`, matched by the project folder), skips review sessions, tool output, injected context and subagents, and prints each user message with the assistant text just before it. Its last line is the session count per tool. The transcripts are very large, so never read one whole.
+4. If `python3` is missing, say so under Coverage and list the files by hand: Claude Code files in `~/.claude/projects/<slug>*/*.jsonl` (`<slug>` is the project path with every character that is not a letter or digit turned into `-`), Codex files in `~/.codex/sessions/**/rollout-*.jsonl` whose first line's `cwd` is inside the project. Take only those modified inside the window.
+5. For each message that corrects something, use the assistant text printed before it, so the report says what was corrected.
+6. Read the memory index (`MEMORY.md` in the project memory folder listed under "This session"). Do not propose a fact that is already saved. If a saved fact was ignored, say that instead: the fix is different.
 7. Read `.claude/workflow/inbox.md` and propose where each note belongs.
 8. Write the report to `.claude/workflow/reviews/<YYYY-MM-DD>-nightly.md` with these sections:
-   - **Counts.** Sessions, corrections, asked twice. One line, so the weekly review can add them up.
-   - **Corrections.** Date, what the user corrected (short exact quote), what Claude had done.
+   - **Counts.** Sessions per tool, corrections, asked twice. One line, so the weekly review can add them up.
+   - **Corrections.** Date, what the user corrected (short exact quote), what the assistant had done, and in which tool.
    - **Asked twice.** Things the user had to repeat. Follow-up questions on one list are not asked twice; count only real repeats.
    - **Repeated jobs.** Jobs of the same shape done 2 or more times, with the words the user used.
    - **Inbox.** Each note and where it should go.

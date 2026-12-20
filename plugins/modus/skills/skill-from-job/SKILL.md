@@ -22,7 +22,7 @@ A skill is the job written down right after it went well, while the corrections 
 6. Add supporting files only when they earn their place: 2 or 3 examples of great output the user actually used, a template, or a script.
 7. Follow the user's rules and the project's hard rules. A skill never pushes, opens a PR or adds attribution lines by itself.
 8. Test it. Start a helper with no context from this session, give it only the skill and a real input, and compare the result with what the user accepted. If it fails, the skill is missing something. Fix the skill, not the output.
-9. Tell the user the path and ask whether this skill matters enough for an eval (`/modus:skill-eval`).
+9. Tell the user the path and ask whether this skill matters enough for an eval (the modus skill-eval skill).
 
 ## After that
 

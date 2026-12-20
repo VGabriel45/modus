@@ -17,7 +17,7 @@ Order of authority: the user's message in the session, then the user's own rules
 
 ## 2. Memory
 
-- Facts about the user, the project and the people live in the project memory folder named in your system prompt, one fact per file, each with its date.
+- Facts about the user, the project and the people live in the project memory folder listed under "This session", one fact per file, each with its date, and one line per file in its `MEMORY.md`.
 - At the end of every task, do a memory pass: save what was learned with the date, fix what is now wrong, and tell the user one line per change, or "memory: nothing new".
 - If the user has to say something twice, something is missing from memory. Save it then and say where.
 - If two facts disagree, or you are unsure a fact is true, ask the user.
@@ -28,21 +28,21 @@ Order of authority: the user's message in the session, then the user's own rules
 ## 3. Fresh context
 
 - One session per task. Tell the user to start a fresh one as soon as you repeat yourself or forget something they said.
-- On long work, write a one-page handoff with `/modus:handoff`.
+- On long work, write a one-page handoff with the modus handoff skill.
 - Send heavy reading to helpers. Bring back short summaries only.
 
 ## 4. Skills and evals
 
-- When a job that will repeat is finished, turn it into a one-page project skill with `/modus:skill-from-job`. One job per skill, described in the user's own words.
+- When a job that will repeat is finished, turn it into a one-page project skill with the modus skill-from-job skill. One job per skill, described in the user's own words.
 - Every time the user corrects a job that has a skill, add one dated line to `<person>/corrections/<skill>.md` for this plugin's skills, or to the skill's Corrections section for project skills.
-- Any skill that matters gets an eval: `/modus:skill-eval`.
+- Any skill that matters gets an eval: the modus skill-eval skill.
 
 ## 5. Taste
 
 - `<person>/taste.md` holds work the user loves and hates, always and never, approvals and rejections.
 - Every rejection adds one dated sentence on why. Every approval of important work adds one dated line under Approvals.
 - When the user is unsure, give 5 versions. Record which won and why the others lost.
-- Before showing anything important, run `/modus:taste-review`. The verdict is ship, fix or start over.
+- Before showing anything important, run the modus taste-review skill. The verdict is ship, fix or start over.
 - `<person>/inspiration/` holds others' work the user wishes they had made, one line each on what is good.
 
 ## 6. Agency
@@ -67,4 +67,4 @@ Always ask first, because it sends, pays, deletes or reaches someone: push, set 
 
 - Do a task by hand once, save it as a skill, then schedule it.
 - A new routine stays in draft until the user has agreed with its output 10 times in a row. The streak is in `.claude/workflow/routines.md`.
-- `/modus:nightly-review` and `/modus:weekly-review` write reports to `.claude/workflow/reviews/` and change nothing else.
+- The modus nightly-review and weekly-review skills write reports to `.claude/workflow/reviews/` and change nothing else. They skip the brief and the Check question, because a scheduled run has nobody to answer; the skill's own checks are the proof.

@@ -7,11 +7,11 @@
     {
       "name": "modus",
       "source": "./plugins/modus",
-      "description": "A way of working for Claude Code: briefs with a proof of done, memory passes, handoffs, taste, skills from finished jobs, evals and reviews.",
+      "description": "A way of working for Claude Code and Codex: briefs with a proof of done, memory passes, handoffs, taste, skills from finished jobs, evals and reviews.",
       "category": "productivity"
     }
   ],
   "metadata": {
-    "description": "Modus, a plugin for Claude Code."
+    "description": "Modus, a plugin for Claude Code and Codex."
   }
 }

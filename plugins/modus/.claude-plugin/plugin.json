@@ -1,8 +1,8 @@
 {
   "name": "modus",
   "displayName": "Modus",
-  "version": "0.1.0",
-  "description": "A way of working for Claude Code: briefs with a proof of done, a memory pass after every task, handoffs, a taste file, skills built from finished jobs, evals, and nightly and weekly reviews. The agreement loads at the start of every session.",
+  "version": "0.2.0",
+  "description": "A way of working for Claude Code and Codex: briefs with a proof of done, a memory pass after every task, handoffs, a taste file, skills built from finished jobs, evals, and nightly and weekly reviews. The agreement loads at the start of every session.",
   "author": {
     "name": "VGabriel45"
   },

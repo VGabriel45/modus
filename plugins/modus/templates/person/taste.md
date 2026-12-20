@@ -1,6 +1,6 @@
 # Taste
 
-What the user loves, hates, always wants and never wants. `/modus:taste-review` checks work against this file.
+What the user loves, hates, always wants and never wants. The modus taste-review skill checks work against this file.
 
 ## Love
 
